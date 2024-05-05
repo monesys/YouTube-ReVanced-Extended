@@ -15,8 +15,8 @@ cli-source = "j-hc/revanced-cli"
 build-mode = "apk"
 version = "19.16.38"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube/"
-excluded-patches = "'Custom branding icon YouTube' 'Custom branding name YouTube' 'Custom branding heading' 'Custom package name' 'Spoof player parameters' 'Hide fullscreen button' 'Hide voice search button'"
-included-patches = "'Hide player buttons background'"
+excluded-patches = "'Custom branding icon YouTube' 'Custom branding heading'"
+included-patches = "'Change player flyout panel toggles' 'Custom branding name YouTube' 'Hide animated button background' 'Hide double tap to like animations' 'Hide player buttons background' 'MaterialYou' 'Spoof player parameters'"
 
 #[YouTube-Music-Extended]
 #app-name = "YouTube Music"

@@ -1,5 +1,5 @@
-YouTube-Extended: 19.16.38  
 YouTube-Music-Extended (arm64-v8a): 6.29.58  
+YouTube-Extended: 19.16.38  
 YouTube-Music-Extended (arm-v7a): 6.29.58  
 
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  

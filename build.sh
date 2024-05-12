@@ -172,6 +172,7 @@ log "\nInstall [Microg](https://github.com/ReVanced/GmsCore/releases) for non-ro
 log "Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach root ReVanced YouTube and YT Music from Play Store"
 log "\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n"
 log "$(cat $TEMP_DIR/*-rv/changelog.md)"
+log "Test"
 
 SKIPPED=$(cat $TEMP_DIR/skipped 2>/dev/null || :)
 if [ -n "$SKIPPED" ]; then

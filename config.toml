@@ -1,6 +1,6 @@
 enable-magisk-update = true   # set this to false if you do not want to receive updates for the module in magisk app
-patches-version = "v4.8.0-dev.6"
-integrations-version = "v1.9.0-dev.5"
+#patches-version = "v4.8.0-dev.6"
+#integrations-version = "v1.9.0-dev.5"
 # add 'enabled = false' for not patching a specific app or remove it from the config
 # see https://github.com/j-hc/revanced-magisk-module/blob/main/CONFIG.md for more detailed explanations
 
@@ -13,7 +13,7 @@ patches-source = "inotia00/revanced-patches"
 integrations-source = "inotia00/revanced-integrations"
 cli-source = "j-hc/revanced-cli"
 build-mode = "apk"
-#version = "19.16.38"
+version = "beta"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube/"
 excluded-patches = "'Custom branding heading'"
 included-patches = "'Change player flyout panel toggles' 'Custom package name' 'Custom branding icon YouTube' 'Custom branding name YouTube' 'Hide player buttons background' 'Hide player button background' 'MaterialYou'"

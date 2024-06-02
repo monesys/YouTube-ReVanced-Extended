@@ -5,7 +5,7 @@
       "value" : "com.rvx.android.youtube"
     }, {
       "key" : "PackageNameYouTubeMusic",
-      "value" : "app.rvx.android.apps.youtube.music"
+      "value" : "com.rvx.android.apps.youtube.music"
     } ]
   }, {
     "patchName" : "Custom branding icon YouTube",

@@ -2,7 +2,7 @@
     "patchName" : "Custom package name",
     "options" : [ {
       "key" : "PackageNameYouTube",
-      "value" : "app.rvx.android.youtube"
+      "value" : "com.rvx.android.youtube"
     }, {
       "key" : "PackageNameYouTubeMusic",
       "value" : "com.rvx.android.apps.youtube.music"
@@ -17,6 +17,6 @@
     "patchName" : "Custom branding name YouTube",
     "options" : [ {
       "key" : "AppName",
-      "value" : "ReVanced Extended"
+      "value" : "RVGX"
     } ]
   } ]

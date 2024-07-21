@@ -1,22 +1,29 @@
-[ {
-    "patchName" : "Custom package name",
-    "options" : [ {
-      "key" : "PackageNameYouTube",
-      "value" : "com.rvx.android.youtube"
-    }, {
-      "key" : "PackageNameYouTubeMusic",
-      "value" : "com.rvx.android.apps.youtube.music"
-    } ]
-  }, {
-    "patchName" : "Custom branding icon YouTube",
-    "options" : [ {
-      "key" : "AppIcon",
-      "value" : "Revancify Blue"
-    } ]
-  }, {
-    "patchName" : "Custom branding name YouTube",
-    "options" : [ {
-      "key" : "AppName",
-      "value" : "RVGX"
-    } ]
-  } ]
+[
+  {
+    "patchName": "GmsCore support",
+    "options": [
+      {
+        "key": "PackageNameYouTube",
+        "value": "com.rvx.android.youtube"
+      }
+    ]
+  },
+  {
+    "patchName": "Custom branding name for YouTube",
+    "options": [
+      {
+        "key": "AppName",
+        "value": "RVXG"
+      }
+    ]
+  },
+  {
+    "patchName": "Custom branding icon for YouTube",
+    "options": [
+      {
+        "key": "AppIcon",
+        "value": "revancify_red"
+      }
+    ]
+  }
+]

@@ -11,3 +11,7 @@ Patches: inotia00/revanced-patches-4.10.3.jar
 
 CLI: j-hc/revanced-cli-4.6.0-all.jar    
 Test  
+patches_ver  
+1  
+  
+temp/inotia00-rv/patches-v4.10.3.json  

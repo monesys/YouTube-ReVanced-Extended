@@ -77,8 +77,7 @@ get_rv_prebuilts() {
 			echo -n "$file "
 			echo -e "[Changelog](https://github.com/${src}/releases/tag/${tag_name})\n" >>"$dir/changelog.md"
    			echo "test1"
-   			echo "${tag_name}"
-      			echo -e "${tag_name}"
+
 		fi
 	done
 	echo

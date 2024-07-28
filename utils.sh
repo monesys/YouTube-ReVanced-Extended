@@ -76,7 +76,6 @@ get_rv_prebuilts() {
 			gh_dl "$file" "$url" >&2 || return 1
 			echo -n "$file "
 			echo -e "[Changelog](https://github.com/${src}/releases/tag/${tag_name})\n" >>"$dir/changelog.md"
-   			echo "test1"
 
 		fi
 	done

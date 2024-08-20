@@ -1,14 +1,4 @@
-        
 [
-  {
-    "patchName": "GmsCore support",
-    "options": [
-      {
-        "key": "PackageNameYouTube",
-        "value": "anddea.youtube"
-      }
-    ]
-  },
   {
     "patchName": "Custom branding icon for YouTube",
     "options": [
@@ -19,13 +9,12 @@
     ]
   },
   {
-    "patchName": "Custom branding name for YouTube",
+    "patchName": "GmsCore support",
     "options": [
       {
-        "key": "AppName",
-        "value": "ReVanced Extended"
+        "key": "PackageNameYouTube",
+        "value": "anddea.youtube"
       }
     ]
   }
 ]
-        

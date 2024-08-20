@@ -5,13 +5,9 @@ Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach root ReVanc
 
 [revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)
   
-Integrations: inotia00/revanced-integrations-1.12.3.apk  
-Patches: inotia00/revanced-patches-4.12.3.jar  
-[Changelog](https://github.com/inotia00/revanced-patches/releases/tag/v4.12.3)
+Integrations: anddea/revanced-integrations-0.154.0.apk  
+Patches: anddea/revanced-patches-2.227.0.jar  
+[Changelog](https://github.com/anddea/revanced-patches/releases/tag/v2.227.0)
 
 CLI: j-hc/revanced-cli-4.6.0-all.jar    
 Test  
-patches_ver  
-1  
-  
-temp/inotia00-rv/patches-v4.12.3.json  

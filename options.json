@@ -1,10 +1,10 @@
 [
   {
-    "patchName": "Custom branding icon for YouTube",
+    "patchName": "GmsCore support",
     "options": [
       {
-        "key": "AppIcon",
-        "value": "mmt_yellow"
+        "key": "PackageNameYouTube",
+        "value": "app.rvx.android.youtube"
       }
     ]
   },
@@ -18,11 +18,11 @@
     ]
   },
   {
-    "patchName": "GmsCore support",
+    "patchName": "Custom branding icon for YouTube",
     "options": [
       {
-        "key": "PackageNameYouTube",
-        "value": "anddea.youtube"
+        "key": "AppIcon",
+        "value": "mmt"
       }
     ]
   }

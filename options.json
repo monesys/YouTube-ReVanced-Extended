@@ -5,6 +5,10 @@
       {
         "key": "PackageNameYouTube",
         "value": "com.rvx.android.youtube"
+      },
+        {
+        "key": "PackageNameYouTubeMusic",
+        "value": "com.google.android.apps.youtube.music"
       }
     ]
   },
